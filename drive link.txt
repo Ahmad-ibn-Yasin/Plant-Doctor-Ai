@@ -1,0 +1,8 @@
+This Google Drive link contains the complete Plant_Doctor_AI_project
+ 
+Including : 
+Google Colab notebook
+Trained model files
+
+
+https://drive.google.com/drive/folders/1kfBR6yL9K5rebHOF_v9by0znjDjRMUv4?usp=sharing
